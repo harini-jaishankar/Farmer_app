@@ -1,0 +1,7 @@
+app:
+  name: farmer-platform
+  env: dev
+  port: 8080
+
+database:
+  url: "postgres://postgres:postgres@localhost:5432/farmerdb?sslmode=disable"
